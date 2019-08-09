@@ -1,1 +1,14 @@
-TBD
+## Why only 1 cargo wagon for each train?
+In some of the very early concepts of TLS I had used one train with multiple cargo wagons to deliver resources to outposts.  One of the issues that came up was that one outpost may need furnaces while another needed belts.  The train would travel all the way to a distant outpost just to deliver a few furnaces, and then travel all the way back to the main base to restock, and then travel all the way to another distant outpost to deliver a few belts.  This caused massive delays.  Another issue was that the unloader required many expensive inserters which was not conducive to expanding rapidly in the mid-late game.  A third issue that came up was that logic based filter inserters are hard to configure for multiple wagons.  You must somehow add in filters such that each wagon unloader knows what to expect from the wagon and can set filter inserters appropriately.  If you do not do this, then you will have all filter inserters attempting to unload rails when only one wagon has rails.  One final reason is that expensive resources, such as speed module 3s, often hold up big trains from being full and cause issues when outposts are always requesting the build train for resources the build train doesn't have.
+
+## Why double headed trains?
+Double headed trains is a personal preference for my map to reduce the number of loops in the train system to none.  This was an effort to keep the train pathfinding algorithm from consuming too many resources.  You should be able to use this train system with single direction trains very easily!  You simply have to make the proper loops/exits at the end of the line.  This will make the build trains much faster.
+
+## Why active provider chests?
+When the stack filter inserters unload the contents of the train directly into chests, those chests will fill up very quickly.  If chests become congested, it could cause build trains to get stuck or not be able to unload.  By using active provider chests, any issues with storage can easily be remedied by adding more storage chests.
+
+## Do I have to use the TLS Loaders with all the combinators?
+No.  The blueprints provided for the TLS loaders are for your convenience.  You can use a basic combinator-free loading system or your own loaders if you prefer.  You can set filters on the train cargo wagons as well, if that is what you prefer.
+
+## A train sometimes stops in the middle of my rail network and no-paths, why?
+Sometimes the bots will build the train stop for a build train before the substation/combinator it is directly wired to is placed.  When this happens, the train stop is enabled by default.  Once the first colored wire is connected, it becomes disabled.  I don't have a solution for this as I cannot control what order the bots build.  If this really bothers you, you can use train stops with temporary names while it is building and then stamp the real train stop names after that.
