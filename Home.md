@@ -23,7 +23,7 @@ Features
 FAQ
 
 Schematics
-* [Loader](Schematics-[Loader]]
+* [Loader](Schematics-%5BLoader%5B]
 * [Dispatcher](Schematics-(Dispatcher)]
 * [Trash](Schematics-(Trash)]
 * [Unloader](Schematics-(Unloader)]
