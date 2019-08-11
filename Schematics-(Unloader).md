@@ -1,4 +1,4 @@
-![Schematics](https://github.com/rain9441/factorio-tls/blob/master/screenshots/10-unloader-schematics.png)
+[Schematics](https://github.com/rain9441/factorio-tls/blob/master/screenshots/10-unloader-schematics.png)
 
 The unloader logic works on the basic idea of determining unique resources that exist on the train, and whose quantity stored in the logistic network are less than the quantity desired by the configuration of the station itself.  It's fairly easy to break that down into different parts.
 
