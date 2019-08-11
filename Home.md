@@ -22,7 +22,6 @@ Information on all of the features that exist in TLS.
 * [Fluid Unloader](Fluid-Unloader)
 * [Trash System](Trash-System)
 
-## [FAQ](FAQ)
 
 ## Schematics
 Detailed break down of all the circuitry.  Learn how it works and what each and every combinator does.
@@ -30,3 +29,5 @@ Detailed break down of all the circuitry.  Learn how it works and what each and 
 * [Dispatcher](Schematics-(Dispatcher))
 * [Trash](Schematics-(Trash))
 * [Unloader](Schematics-(Unloader))
+
+[FAQ](FAQ)
