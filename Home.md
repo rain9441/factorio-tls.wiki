@@ -23,7 +23,7 @@ Features
 FAQ
 
 Schematics
-* [Loader](Schematics-Loader]
+* [Loader](/rain9441/factorio-tls/wiki/Schematics-(Loader)]
 * [Dispatcher](Schematics-(Dispatcher)]
 * [Trash](Schematics-(Trash)]
 * [Unloader](Schematics-(Unloader)]
