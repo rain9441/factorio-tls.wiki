@@ -7,6 +7,7 @@ TLS is a project to help with outposting.  Keep your outposts stocked with whate
 If you would like to know more about what TLS is, check out the [Overview](Overview) and read about it.
 
 ## How to
+Information on how to get TLS into your base.
 * Integration with your base
 * Placing the Loaders
 * Your first outpost
@@ -14,6 +15,7 @@ If you would like to know more about what TLS is, check out the [Overview](Overv
 * Customizing TLS
 
 ## Features
+Information on all of the features that exist in TLS.
 * [Dispatcher](Dispatcher)
 * [Multiple Trains, One Unloader](Train-Stop-Alignment)
 * [Logistic & Construction Bots](Logistic-&-Construction-Bots)
@@ -23,6 +25,7 @@ If you would like to know more about what TLS is, check out the [Overview](Overv
 ## [FAQ](FAQ)
 
 ## Schematics
+Detailed break down of all the circuitry.  Learn how it works and what each and every combinator does.
 * [Loader](Schematics-(Loader))
 * [Dispatcher](Schematics-(Dispatcher))
 * [Trash](Schematics-(Trash))
