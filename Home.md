@@ -20,10 +20,10 @@ Features
 * [Fluid Unloader](Fluid-Unloader)
 * [Trash System](Trash-System)
 
-FAQ
+[FAQ](FAQ)
 
 Schematics
-* [Loader](https://github.com/rain9441/factorio-tls/wiki/Schematics-(Loader))
-* [Dispatcher](https://github.com/rain9441/factorio-tls/wiki/Schematics-(Dispatcher))
-* [Trash](https://github.com/rain9441/factorio-tls/wiki/Schematics-(Trash))
+* [Loader](Schematics-(Loader))
+* [Dispatcher](Schematics-(Dispatcher))
+* [Trash](Schematics-(Trash))
 * [Unloader](Schematics-(Unloader))
