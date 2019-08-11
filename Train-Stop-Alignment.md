@@ -7,3 +7,5 @@ This design gives us flexibility as we can configure different trains to suit di
 Using multiple train stops in a row like this makes the build very compact.  It has the added benefit of being (nearly) infinitely extendable.  You can have as many unique build trains as you'd like so long as you continue to extend the rail and train stops outward beyond the core of the Unloader.  All you have to do is to build an appropriately sized train whose single cargo wagon aligns with the Unloader's stack inserters.
 
 We do sacrifice some unloading speed, which means the trains will not be able to service many outposts very rapidly.  It is not often the case that players create outposts so frequently that it will cause the trains to fall behind schedule.
+
+[[https://github.com/rain9441/factorio-tls/blob/master/screenshots/04-train-alignment.png]]
