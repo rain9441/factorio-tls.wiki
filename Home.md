@@ -1,1 +1,1 @@
-[[/screenshots/01-overview.png]]
+[[https://github.com/rain9441/factorio-tls/blob/master/screenshots/01-overview.png]]
