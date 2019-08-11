@@ -24,6 +24,6 @@ FAQ
 
 Schematics
 * [Loader](https://github.com/rain9441/factorio-tls/wiki/Schematics-(Loader))
-* [Dispatcher](https://github.com/rain9441/factorio-tls/wiki/Schematics-(Dispatcher)]
-* [Trash](https://github.com/rain9441/factorio-tls/wiki/Schematics-(Trash)]
-* [Unloader](https://github.com/rain9441/factorio-tls/wiki/Schematics-(Unloader)]
+* [Dispatcher](https://github.com/rain9441/factorio-tls/wiki/Schematics-(Dispatcher))
+* [Trash](https://github.com/rain9441/factorio-tls/wiki/Schematics-(Trash))
+* [Unloader](Schematics-(Unloader))
