@@ -15,8 +15,8 @@ How to
 
 Features
 * [Dispatcher](Dispatcher)
-* [Multiple Trains, One Unloader](TrainStopAlignment)
-* [Logistic & Construction Bots](Logistic & Construction Bots)
+* [Multiple Trains, One Unloader](Train-Stop-Alignment)
+* [Logistic & Construction Bots](Logistic-&-Construction-Bots)
 * [Fluid Unloader](Fluid Unloader)
 * [Trash System](Trash System)
 
