@@ -1,3 +1,5 @@
+[[https://github.com/rain9441/factorio-tls/blob/master/screenshots/10-unloader-schematics.png]]
+
 The unloader logic works on the basic idea of determining unique resources that exist on the train, and whose quantity stored in the logistic network are less than the quantity desired by the configuration of the station itself.  It's fairly easy to break that down into different parts.
 
 To read the contents of the logistic network, we use two roboports.  One roboport (P19) is configured to read logistic network contents into G5, the other (P20), reads robot statistics (But only total construction and logistics bots, as their respective signal) into R4.  We also connect R4 to the two stack inserters that fill the roboports (I17 and I18) which are configured to Read hand contents with mode Hold.  Additionally, R4 is connected to the two steel chests (B15 and B16) that hold any additional bots that are in queue to be inserted into the roboport.  This gives us the number of bots in the roboports plus the number held by the inserters plus the number in the temporary steel chest storage which is a pin point accurate number of bots we will have available.
