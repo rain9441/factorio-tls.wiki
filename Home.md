@@ -4,7 +4,7 @@
 
 TLS is a project to help with outposting.  Keep your outposts stocked with whatever resources you'd like.  Let trains do the heavy lifting of moving everything.  Let bots do the heavy lifting of building everything.
 
-If you would like to know more about what TLS is, check out the (Overview)[/Overview] and read about it.
+If you would like to know more about what TLS is, check out the [Overview](/Overview) and read about it.
 
 How to
 * Integration with your base
