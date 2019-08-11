@@ -17,13 +17,13 @@ Features
 * [Dispatcher](Dispatcher)
 * [Multiple Trains, One Unloader](Train-Stop-Alignment)
 * [Logistic & Construction Bots](Logistic-&-Construction-Bots)
-* [Fluid Unloader](Fluid Unloader)
-* [Trash System](Trash System)
+* [Fluid Unloader](Fluid-Unloader)
+* [Trash System](Trash-System)
 
 FAQ
 
 Schematics
-* Loader
-* Dispatcher
-* Trash
-* Unloader
+* [Loader](Schematics-(Loader)]
+* [Dispatcher](Schematics-(Dispatcher)]
+* [Trash](Schematics-(Trash)]
+* [Unloader](Schematics-(Unloader)]
