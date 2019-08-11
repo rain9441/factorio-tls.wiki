@@ -14,11 +14,11 @@ How to
 * Customizing TLS
 
 Features
-* Dispatcher
-* Multiple Trains, One Unloader
-* Logistic & Construction Bots
-* Fluid Unloader
-* Trash System
+* [Dispatcher](Dispatcher)
+* [Multiple Trains, One Unloader](Train Stop Alignment)
+* [Logistic & Construction Bots](Logistic & Construction Bots)
+* [Fluid Unloader](Fluid Unloader)
+* [Trash System](Trash System)
 
 FAQ
 
