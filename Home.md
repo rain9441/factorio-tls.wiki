@@ -33,4 +33,4 @@ Detailed break down of all the circuitry.  Learn how it works and what each and 
 [FAQ](FAQ)
 
 ## Contact
-Checkout out [rain9441](https://www.twitch.tv/rain9441) on twitch or join [Discord](https://discord.gg/sTf45MZ) for any comments, questions, or suggestions.
+Checkout out [rain9441](https://www.twitch.tv/rain9441) on Twitch or join [Discord](https://discord.gg/sTf45MZ) for any comments, questions, or suggestions.
